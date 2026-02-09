@@ -1,4 +1,4 @@
-This is bare bones and basic. The idea behind this is not to make a production app and sell it. It is simple to learn more about two different things in one project. 
+This is bare bones and basic. The idea behind this is not to make a production app and sell it. It is simply to learn more about two different things in one project. 
 
 Background: I am in the proccess of trying to find a new role. I have not traditionally been in tech roles. I am looking for a role on a SOC or even as a software developer. 
 These are very different worlds from where I have been before. I am looking forward to learning everyday about new methods and skills that I was not away of yesterday. 
