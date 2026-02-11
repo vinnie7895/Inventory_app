@@ -8,6 +8,7 @@ main = Blueprint("main", __name__)
 def home():
     init_db()
 
+
     if request.method == "POST":
         name = request.form["name"]
         quantity = request.form["quantity"]
@@ -31,4 +32,15 @@ def delete_item_route(item_id):
     delete_item(item_id)
     log_event(f"Item deleted: id={item_id}")
     return redirect(url_for("main.home"))
+
+@main.route("/add", methods=["POST"])
+def add_item():
+    name = request.form.get("name")
+    quantity = request.form.get("quantity")
+    
+    if name and quantity:
+        insert_item(name, int(quantity))
+        log_event(f"Item added: {name}, quantity={quantity}")
+    
+    return redirect(url_for("main.home"))  # redirect back to home page
 
