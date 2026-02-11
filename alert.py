@@ -30,14 +30,27 @@ def parse_event(line):
     return "other"
 
 def check_alerts():
+    global delete_alert_active, update_alert_active
+
     """Scan recent events and trigger alerts."""
     deletes = sum(1 for e in recent_events if e == "delete")
     updates = sum(1 for e in recent_events if e == "update")
 
     if deletes >= MAX_DELETES:
         print("⚠️ ALERT: Too many deletes!")
+        delete_alert_active = True
+
+    else:
+        #reset latch 
+        delete_alert_active = False
+
     if updates >= MAX_UPDATES:
         print("⚠️ ALERT: Too many updates!")
+        update_alert_active = True
+
+    else:
+        update_alert_active = False
+
 
 def monitor():
     """Continuously watch the log file for new events."""
