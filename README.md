@@ -12,3 +12,4 @@ My code should reflect that. I am not sure how it is done in the real world, but
 I know that I could make longer programs, but this seems more elegant. One day it would be nice to talk to another person about this. Find out what there journey was like and if they fell into the 
 same pittfalls. I am sure that there are common mistakes. People probably lean on AI a little too much. I am trying to avoid this because I feel that it is important to understand an to not just copy.
 
+I added a master branch. I believe that is where I am going to keep the reject moving fwd. Not to sure yet this is my first time really trying to learn GIT.
