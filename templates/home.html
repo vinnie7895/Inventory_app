@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secure Inventory</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Secure Inventory</h1>
+
+        <!-- Alerts section -->
+        {% if alerts %}
+            <div class="alerts">
+                {% for alert in alerts %}
+                    <div class="alert">{{ alert }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+        <button id="theme-toggle" class="theme-toggle">
+          🌙 Dark Mode
+        </button>
+
+
+        <!-- Add new item -->
+        <h2>Add New Item</h2>
+        <form method="POST" action="{{ url_for('main.add_item') }}">
+            <label>
+                Item name:
+                <input type="text" name="name" required>
+            </label>
+            <label>
+                Quantity:
+                <input type="number" name="quantity" required min="0">
+            </label>
+            <button type="submit">Add Item</button>
+        </form>
+
+        <hr>
+
+        <!-- Inventory table -->
+        <h2>Inventory Items</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>Update</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in items %}
+                <tr>
+                    <td>{{ item[0] }}</td>
+                    <td>{{ item[1] }}</td>
+                    <td>{{ item[2] }}</td>
+                    <td>
+                        <form action="{{ url_for('main.update_item', item_id=item[0]) }}" method="POST">
+                            <input type="number" name="quantity" value="{{ item[2] }}" min="0">
+                            <button type="submit">Update</button>
+                        </form>
+                    </td>
+                    <td>
+                        <form action="{{ url_for('main.delete_item_route', item_id=item[0]) }}" method="POST">
+                            <button type="submit">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <script>
+    const toggle = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+
+    function setTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+        toggle.textContent = theme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
+    }
+
+    const savedTheme = localStorage.getItem("theme") || "light";
+    setTheme(savedTheme);
+
+    toggle.addEventListener("click", () => {
+        const current = root.getAttribute("data-theme");
+        setTheme(current === "dark" ? "light" : "dark");
+    });
+</script>
+
+</body>
+</html>
+
+

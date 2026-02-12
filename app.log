@@ -1,0 +1,216 @@
+2026-02-11 10:33:51,185 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-11 10:33:51,185 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-11 10:33:51,185 - INFO -  * Restarting with stat
+2026-02-11 10:33:51,265 - WARNING -  * Debugger is active!
+2026-02-11 10:33:51,267 - INFO -  * Debugger PIN: 501-242-557
+2026-02-11 10:34:00,452 - INFO - inventory page viewed
+2026-02-11 10:34:00,455 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:00] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:00,464 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:02,275 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:02,276 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:02] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:02,277 - INFO - inventory page viewed
+2026-02-11 10:34:02,277 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:02] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:02,283 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:04,248 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:04,248 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:04] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:04,249 - INFO - inventory page viewed
+2026-02-11 10:34:04,249 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:04] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:04,255 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:05,523 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:05,523 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:05] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:05,524 - INFO - inventory page viewed
+2026-02-11 10:34:05,525 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:05] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:05,530 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:06,640 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:06,640 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:06] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:06,641 - INFO - inventory page viewed
+2026-02-11 10:34:06,642 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:06] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:06,647 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:07,780 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:07,781 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:07] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:07,782 - INFO - inventory page viewed
+2026-02-11 10:34:07,782 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:07] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:07,788 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:09,813 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:09,813 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:09] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:09,814 - INFO - inventory page viewed
+2026-02-11 10:34:09,814 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:09] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:09,820 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:10,953 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:10,953 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:10] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:10,954 - INFO - inventory page viewed
+2026-02-11 10:34:10,955 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:10] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:10,960 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:13,982 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:13,982 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:13] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:13,984 - INFO - inventory page viewed
+2026-02-11 10:34:13,984 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:13] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:13,991 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:15,302 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:15,302 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:15] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:15,303 - INFO - inventory page viewed
+2026-02-11 10:34:15,303 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:15] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:15,309 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:20,103 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:20,103 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:20] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:20,104 - INFO - inventory page viewed
+2026-02-11 10:34:20,104 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:20] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:20,111 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:24,588 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:24,588 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:24] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:24,590 - INFO - inventory page viewed
+2026-02-11 10:34:24,590 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:24] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:24,596 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:27,040 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:27,040 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:27,041 - INFO - inventory page viewed
+2026-02-11 10:34:27,042 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:27,047 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:27,363 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:27,363 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:27,365 - INFO - inventory page viewed
+2026-02-11 10:34:27,365 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:27,371 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:27,503 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:27,503 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:27,505 - INFO - inventory page viewed
+2026-02-11 10:34:27,505 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:27,511 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 10:34:46,878 - INFO - Item updated: id=1, new_quantity=1
+2026-02-11 10:34:46,879 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:46] "[32mPOST /update/1 HTTP/1.1[0m" 302 -
+2026-02-11 10:34:46,880 - INFO - inventory page viewed
+2026-02-11 10:34:46,880 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:46] "GET / HTTP/1.1" 200 -
+2026-02-11 10:34:46,887 - INFO - 127.0.0.1 - - [11/Feb/2026 10:34:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 15:44:21,086 - INFO - Item added: Vinnie, quantity=1
+2026-02-11 15:44:21,086 - INFO - 127.0.0.1 - - [11/Feb/2026 15:44:21] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-02-11 15:44:21,087 - INFO - inventory page viewed
+2026-02-11 15:44:21,087 - INFO - 127.0.0.1 - - [11/Feb/2026 15:44:21] "GET / HTTP/1.1" 200 -
+2026-02-11 15:44:21,093 - INFO - 127.0.0.1 - - [11/Feb/2026 15:44:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 15:44:38,777 - INFO - Item added: apple sauce , quantity=1
+2026-02-11 15:44:38,777 - INFO - 127.0.0.1 - - [11/Feb/2026 15:44:38] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-02-11 15:44:38,778 - INFO - inventory page viewed
+2026-02-11 15:44:38,778 - INFO - 127.0.0.1 - - [11/Feb/2026 15:44:38] "GET / HTTP/1.1" 200 -
+2026-02-11 15:44:38,786 - INFO - 127.0.0.1 - - [11/Feb/2026 15:44:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 15:45:30,573 - INFO - Item added: baseball pro, quantity=26
+2026-02-11 15:45:30,573 - INFO - 127.0.0.1 - - [11/Feb/2026 15:45:30] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-02-11 15:45:30,574 - INFO - inventory page viewed
+2026-02-11 15:45:30,575 - INFO - 127.0.0.1 - - [11/Feb/2026 15:45:30] "GET / HTTP/1.1" 200 -
+2026-02-11 15:45:30,582 - INFO - 127.0.0.1 - - [11/Feb/2026 15:45:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 15:53:55,750 - INFO - inventory page viewed
+2026-02-11 15:53:55,751 - INFO - 127.0.0.1 - - [11/Feb/2026 15:53:55] "GET / HTTP/1.1" 200 -
+2026-02-11 15:53:55,757 - INFO - 127.0.0.1 - - [11/Feb/2026 15:53:55] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:46:00,443 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-11 21:46:00,443 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-11 21:46:00,444 - INFO -  * Restarting with stat
+2026-02-11 21:46:00,526 - WARNING -  * Debugger is active!
+2026-02-11 21:46:00,529 - INFO -  * Debugger PIN: 609-264-009
+2026-02-11 21:46:04,025 - INFO - inventory page viewed
+2026-02-11 21:46:04,028 - INFO - 127.0.0.1 - - [11/Feb/2026 21:46:04] "GET / HTTP/1.1" 200 -
+2026-02-11 21:46:04,039 - INFO - 127.0.0.1 - - [11/Feb/2026 21:46:04] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:49:04,846 - INFO - inventory page viewed
+2026-02-11 21:49:04,846 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:04] "GET / HTTP/1.1" 200 -
+2026-02-11 21:49:04,854 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:04] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:49:07,650 - INFO - inventory page viewed
+2026-02-11 21:49:07,650 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:07] "GET / HTTP/1.1" 200 -
+2026-02-11 21:49:07,657 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 21:49:11,526 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-11 21:49:11,526 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-11 21:49:11,527 - INFO -  * Restarting with stat
+2026-02-11 21:49:11,607 - WARNING -  * Debugger is active!
+2026-02-11 21:49:11,608 - INFO -  * Debugger PIN: 609-264-009
+2026-02-11 21:49:13,509 - INFO - inventory page viewed
+2026-02-11 21:49:13,512 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:13] "GET / HTTP/1.1" 200 -
+2026-02-11 21:49:13,520 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 21:49:15,594 - INFO - inventory page viewed
+2026-02-11 21:49:15,595 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:15] "GET / HTTP/1.1" 200 -
+2026-02-11 21:49:15,601 - INFO - 127.0.0.1 - - [11/Feb/2026 21:49:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 21:50:02,848 - INFO - inventory page viewed
+2026-02-11 21:50:02,848 - INFO - 127.0.0.1 - - [11/Feb/2026 21:50:02] "GET / HTTP/1.1" 200 -
+2026-02-11 21:50:02,855 - INFO - 127.0.0.1 - - [11/Feb/2026 21:50:02] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:54:27,615 - INFO - inventory page viewed
+2026-02-11 21:54:27,616 - INFO - 127.0.0.1 - - [11/Feb/2026 21:54:27] "GET / HTTP/1.1" 200 -
+2026-02-11 21:54:27,622 - INFO - 127.0.0.1 - - [11/Feb/2026 21:54:27] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:54:59,554 - INFO - inventory page viewed
+2026-02-11 21:54:59,554 - INFO - 127.0.0.1 - - [11/Feb/2026 21:54:59] "GET / HTTP/1.1" 200 -
+2026-02-11 21:54:59,560 - INFO - 127.0.0.1 - - [11/Feb/2026 21:54:59] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:58:37,459 - INFO - inventory page viewed
+2026-02-11 21:58:37,459 - INFO - 127.0.0.1 - - [11/Feb/2026 21:58:37] "GET / HTTP/1.1" 200 -
+2026-02-11 21:58:37,466 - INFO - 127.0.0.1 - - [11/Feb/2026 21:58:37] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 21:59:48,537 - INFO - inventory page viewed
+2026-02-11 21:59:48,537 - INFO - 127.0.0.1 - - [11/Feb/2026 21:59:48] "GET / HTTP/1.1" 200 -
+2026-02-11 21:59:48,544 - INFO - 127.0.0.1 - - [11/Feb/2026 21:59:48] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:00:12,912 - INFO - inventory page viewed
+2026-02-11 22:00:12,913 - INFO - 127.0.0.1 - - [11/Feb/2026 22:00:12] "GET / HTTP/1.1" 200 -
+2026-02-11 22:00:12,919 - INFO - 127.0.0.1 - - [11/Feb/2026 22:00:12] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:00:56,995 - INFO - inventory page viewed
+2026-02-11 22:00:56,996 - INFO - 127.0.0.1 - - [11/Feb/2026 22:00:56] "GET / HTTP/1.1" 200 -
+2026-02-11 22:00:57,003 - INFO - 127.0.0.1 - - [11/Feb/2026 22:00:57] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:02:05,650 - INFO - inventory page viewed
+2026-02-11 22:02:05,651 - INFO - 127.0.0.1 - - [11/Feb/2026 22:02:05] "GET / HTTP/1.1" 200 -
+2026-02-11 22:02:05,657 - INFO - 127.0.0.1 - - [11/Feb/2026 22:02:05] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:02:52,719 - INFO - inventory page viewed
+2026-02-11 22:02:52,720 - INFO - 127.0.0.1 - - [11/Feb/2026 22:02:52] "GET / HTTP/1.1" 200 -
+2026-02-11 22:02:52,726 - INFO - 127.0.0.1 - - [11/Feb/2026 22:02:52] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:02:55,127 - INFO - inventory page viewed
+2026-02-11 22:02:55,127 - INFO - 127.0.0.1 - - [11/Feb/2026 22:02:55] "GET / HTTP/1.1" 200 -
+2026-02-11 22:02:55,134 - INFO - 127.0.0.1 - - [11/Feb/2026 22:02:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:03:27,994 - INFO - inventory page viewed
+2026-02-11 22:03:27,994 - INFO - 127.0.0.1 - - [11/Feb/2026 22:03:27] "GET / HTTP/1.1" 200 -
+2026-02-11 22:03:28,001 - INFO - 127.0.0.1 - - [11/Feb/2026 22:03:28] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:03:30,647 - INFO - inventory page viewed
+2026-02-11 22:03:30,647 - INFO - 127.0.0.1 - - [11/Feb/2026 22:03:30] "GET / HTTP/1.1" 200 -
+2026-02-11 22:03:30,654 - INFO - 127.0.0.1 - - [11/Feb/2026 22:03:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:04:20,694 - INFO - inventory page viewed
+2026-02-11 22:04:20,694 - INFO - 127.0.0.1 - - [11/Feb/2026 22:04:20] "GET / HTTP/1.1" 200 -
+2026-02-11 22:04:20,701 - INFO - 127.0.0.1 - - [11/Feb/2026 22:04:20] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:04:22,418 - INFO - inventory page viewed
+2026-02-11 22:04:22,419 - INFO - 127.0.0.1 - - [11/Feb/2026 22:04:22] "GET / HTTP/1.1" 200 -
+2026-02-11 22:04:22,425 - INFO - 127.0.0.1 - - [11/Feb/2026 22:04:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:04:23,745 - INFO - inventory page viewed
+2026-02-11 22:04:23,745 - INFO - 127.0.0.1 - - [11/Feb/2026 22:04:23] "GET / HTTP/1.1" 200 -
+2026-02-11 22:04:23,750 - INFO - 127.0.0.1 - - [11/Feb/2026 22:04:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:05:18,361 - INFO - inventory page viewed
+2026-02-11 22:05:18,361 - INFO - 127.0.0.1 - - [11/Feb/2026 22:05:18] "GET / HTTP/1.1" 200 -
+2026-02-11 22:05:18,369 - INFO - 127.0.0.1 - - [11/Feb/2026 22:05:18] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:05:19,936 - INFO - inventory page viewed
+2026-02-11 22:05:19,936 - INFO - 127.0.0.1 - - [11/Feb/2026 22:05:19] "GET / HTTP/1.1" 200 -
+2026-02-11 22:05:19,943 - INFO - 127.0.0.1 - - [11/Feb/2026 22:05:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:12:07,064 - INFO - inventory page viewed
+2026-02-11 22:12:07,064 - INFO - 127.0.0.1 - - [11/Feb/2026 22:12:07] "GET / HTTP/1.1" 200 -
+2026-02-11 22:12:07,071 - INFO - 127.0.0.1 - - [11/Feb/2026 22:12:07] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:12:29,644 - INFO - inventory page viewed
+2026-02-11 22:12:29,645 - INFO - 127.0.0.1 - - [11/Feb/2026 22:12:29] "GET / HTTP/1.1" 200 -
+2026-02-11 22:12:29,652 - INFO - 127.0.0.1 - - [11/Feb/2026 22:12:29] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:22:54,474 - INFO - inventory page viewed
+2026-02-11 22:22:54,474 - INFO - 127.0.0.1 - - [11/Feb/2026 22:22:54] "GET / HTTP/1.1" 200 -
+2026-02-11 22:22:54,481 - INFO - 127.0.0.1 - - [11/Feb/2026 22:22:54] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:22:58,994 - INFO - inventory page viewed
+2026-02-11 22:22:58,995 - INFO - 127.0.0.1 - - [11/Feb/2026 22:22:58] "GET / HTTP/1.1" 200 -
+2026-02-11 22:22:59,001 - INFO - 127.0.0.1 - - [11/Feb/2026 22:22:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:25:06,887 - INFO - inventory page viewed
+2026-02-11 22:25:06,890 - INFO - 127.0.0.1 - - [11/Feb/2026 22:25:06] "GET / HTTP/1.1" 200 -
+2026-02-11 22:25:06,897 - INFO - 127.0.0.1 - - [11/Feb/2026 22:25:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:25:46,498 - INFO - inventory page viewed
+2026-02-11 22:25:46,501 - INFO - 127.0.0.1 - - [11/Feb/2026 22:25:46] "GET / HTTP/1.1" 200 -
+2026-02-11 22:25:46,507 - INFO - 127.0.0.1 - - [11/Feb/2026 22:25:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:26:26,309 - INFO - inventory page viewed
+2026-02-11 22:26:26,310 - INFO - 127.0.0.1 - - [11/Feb/2026 22:26:26] "GET / HTTP/1.1" 200 -
+2026-02-11 22:26:26,316 - INFO - 127.0.0.1 - - [11/Feb/2026 22:26:26] "GET /static/style.css HTTP/1.1" 200 -
+2026-02-11 22:28:05,306 - INFO - inventory page viewed
+2026-02-11 22:28:05,309 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:05] "GET / HTTP/1.1" 200 -
+2026-02-11 22:28:05,315 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:28:32,921 - INFO - inventory page viewed
+2026-02-11 22:28:32,922 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:32] "GET / HTTP/1.1" 200 -
+2026-02-11 22:28:32,929 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:28:33,685 - INFO - inventory page viewed
+2026-02-11 22:28:33,686 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:33] "GET / HTTP/1.1" 200 -
+2026-02-11 22:28:33,692 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:28:35,629 - INFO - inventory page viewed
+2026-02-11 22:28:35,630 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:35] "GET / HTTP/1.1" 200 -
+2026-02-11 22:28:35,635 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-02-11 22:28:36,177 - INFO - inventory page viewed
+2026-02-11 22:28:36,177 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:36] "GET / HTTP/1.1" 200 -
+2026-02-11 22:28:36,183 - INFO - 127.0.0.1 - - [11/Feb/2026 22:28:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
