@@ -1,90 +1,161 @@
 :root {
-    --bg: #3498DB;
+    --bg: #f5f7fa;
     --card: #ffffff;
-    --text: #333;
-    --table-header: #ddd;
-    --row-hover: #f1f1f1;
-    --button-bg: #34DBCB;
-    --button-hover: #2980b9;
-    --border: #ddd;
-}
-
-[data-theme="dark"] {
-    --bg: #0f172a;          /* deep slate */
-    --card: #020617;       /* near-black */
-    --text: #e5e7eb;       /* light gray */
-    --table-header: #1e293b;
-    --row-hover: #1e293b;
+    --text: #0f172a;
+    --muted-text: #64748b;
+    --table-header: #e5e7eb;
+    --row-hover: #f1f5f9;
     --button-bg: #2563eb;
     --button-hover: #1d4ed8;
-    --border: #334155;
+    --border: #e5e7eb;
+    --accent: #2563eb;
 }
 
-/* General body */
+/* Hacker terminal dark mode */
+[data-theme="dark"] {
+    --bg: #020617;
+    --card: #020617;
+    --text: #d1fae5;
+    --muted-text: #64748b;
+    --table-header: #020617;
+    --row-hover: #022c22;
+    --button-bg: #10b981;
+    --button-hover: #34d399;
+    --border: #022c22;
+    --accent: #10b981;
+}
+
 body {
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    background-color: var(--bg);
-    margin: 20px;
+    font-family: "JetBrains Mono", "Fira Code", monospace;
+    background: var(--bg);
     color: var(--text);
+    margin: 0;
+    padding: 40px;
 }
 
-/* Headings */
-h1, h2 {
-    color: #333;
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
 }
 
-/* Table style */
+.theme-toggle{
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.theme-toggle button {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/*.terminal-bar {
+  font-size: 0.75rem;
+  color: #34d399;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}  dicided to remove might input at a later date.  */
+
+h1 {
+    font-size: 1.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #34d399;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 0.95rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #a7f3d0;
+    margin-top: 40px;
+}
+
 table {
-    border-collapse: seperate;
-    border-spacing: 0;
-    width: 75%;
-    margin-top: 20px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    background-color: var(--table); /*lower portion of the table */
-    border-radius: 6px;
-    overflow: hidden; 
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
 }
 
 th, td {
-    text-align: left;
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
 }
 
 th {
-    background-color: var(--table-header);
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
     color: var(--text);
-
-  }
-
-tr:hover {
-    background-color: var(--row-hover);
+    background: var(--bg);
 }
 
-/* Form inputs and buttons */
-input[type="text"], input[type="number"] {
-    padding: 8px;
-    margin: 5px 0;
-    width: 200px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+tr:hover {
+    background: var(--row-hover);
+}
+
+input[type="text"],
+input[type="number"] {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    border-radius: 6px;
+    outline: none;
+    font-family: inherit;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px rgba(16,185,129,0.4);
 }
 
 button {
-    padding: 8px 15px;
-    background-color: var(--button-bg);
-    color: white;
-    border: none;
-    border-radius: 4px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-family: inherit;
     cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.7rem;
 }
 
 button:hover {
-    background-color: var(--button-hover);
+    background: rgba(16,185,129,0.1);
 }
 
-.theme-toggle {
-    float: right;
+.alert {
+    background: rgba(220, 38, 38, 0.15);
+    border: 1px solid #dc2626;
+    color: #fecaca;
+    padding: 12px;
+    border-radius: 8px;
     margin-bottom: 10px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 30px 0;
 }
 
