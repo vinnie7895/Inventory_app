@@ -7,9 +7,13 @@
 </head>
 <body>
     <div class="container">
+
+        <button id="theme-toggle" class="theme-toggle">
+          🌙 Dark Mode
+        </button>
+
         <h1>Secure Inventory</h1>
 
-        <!-- Alerts section -->
         {% if alerts %}
             <div class="alerts">
                 {% for alert in alerts %}
@@ -17,12 +21,7 @@
                 {% endfor %}
             </div>
         {% endif %}
-        <button id="theme-toggle" class="theme-toggle">
-          🌙 Dark Mode
-        </button>
 
-
-        <!-- Add new item -->
         <h2>Add New Item</h2>
         <form method="POST" action="{{ url_for('main.add_item') }}">
             <label>
@@ -38,7 +37,6 @@
 
         <hr>
 
-        <!-- Inventory table -->
         <h2>Inventory Items</h2>
         <table>
             <thead>
@@ -71,27 +69,33 @@
                 {% endfor %}
             </tbody>
         </table>
+
     </div>
-    <script>
-    const toggle = document.getElementById("theme-toggle");
-    const root = document.documentElement;
 
-    function setTheme(theme) {
-        root.setAttribute("data-theme", theme);
-        localStorage.setItem("theme", theme);
-        toggle.textContent = theme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
-    }
+<script>
+console.log("theme script loaded");
+const toggle = document.getElementById("theme-toggle");
+const root = document.documentElement;
 
-    const savedTheme = localStorage.getItem("theme") || "light";
-    setTheme(savedTheme);
+toggle.addEventListener("click",() => {
+  console.log("toggle clicked");
+});
 
-    toggle.addEventListener("click", () => {
-        const current = root.getAttribute("data-theme");
-        setTheme(current === "dark" ? "light" : "dark");
-    });
+function setTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    localStorage.setItem("theme", theme);
+    toggle.textContent = theme === "dark" ? "☀️ Normal Mode" : "🌙 Hacker Mode";
+}
+
+const savedTheme = localStorage.getItem("theme") || "dark";
+setTheme(savedTheme);
+
+toggle.addEventListener("click", () => {
+    const current = root.getAttribute("data-theme");
+    setTheme(current === "dark" ? "light" : "dark");
+});
 </script>
 
 </body>
-</html>
 
 
